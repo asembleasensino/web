@@ -1,5 +1,5 @@
 ---
-title: resultados consulta
+title: Resultados da consulta ao profesorado
 date: 2026-11-29T21:24:00.000+01:00
 type: Nova
 summary: O 96% do profesorado quere continuar coas mobilizacións e un 75% opta
