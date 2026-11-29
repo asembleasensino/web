@@ -5,7 +5,7 @@ type: Nova
 summary: O 96% do profesorado quere continuar coas mobilizacións e un 75% opta
   por artellar un colectivo que aspire a mudar a realidade do ensino público
   galego.
-image: /uploads/cabeceira-web-1200x630.png
+image: /uploads/resultados_consulta.jpeg
 featured: true
 convocatoria: false
 tamenEnActualidade: true
