@@ -725,6 +725,12 @@
       "nome": "IES Fernando Esquío",
       "concello": "Neda",
       "estado": "activa"
+    },
+    {
+      "codigo": "15027851",
+      "nome": "IES A Cachada",
+      "concello": "Boiro",
+      "estado": "activa"
     }
   ]
 }
