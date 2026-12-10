@@ -743,6 +743,12 @@
       "nome": "IES Illa de Ons",
       "concello": "Bueu",
       "estado": "activa"
+    },
+    {
+      "codigo": "36020313",
+      "nome": "IES de Ponte Caldelas",
+      "concello": "Ponte Caldelas",
+      "estado": "activa"
     }
   ]
 }
