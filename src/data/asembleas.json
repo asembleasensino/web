@@ -713,6 +713,12 @@
       "nome": "IES Eduardo Blanco Amor",
       "concello": "Ourense",
       "estado": "activa"
+    },
+    {
+      "codigo": "15027058",
+      "nome": "IES As Fontiñas",
+      "concello": "Santiago de Compostela",
+      "estado": "activa"
     }
   ]
 }
