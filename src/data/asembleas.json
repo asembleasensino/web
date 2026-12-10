@@ -749,6 +749,12 @@
       "nome": "IES de Ponte Caldelas",
       "concello": "Ponte Caldelas",
       "estado": "activa"
+    },
+    {
+      "codigo": "36018999",
+      "nome": "IES As Barxas",
+      "concello": "Moaña",
+      "estado": "activa"
     }
   ]
 }
