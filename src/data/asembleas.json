@@ -719,6 +719,12 @@
       "nome": "IES As Fontiñas",
       "concello": "Santiago de Compostela",
       "estado": "activa"
+    },
+    {
+      "codigo": "15027216",
+      "nome": "IES Fernando Esquío",
+      "concello": "Neda",
+      "estado": "activa"
     }
   ]
 }
