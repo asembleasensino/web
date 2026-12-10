@@ -707,6 +707,12 @@
       "nome": "IES Laxeiro",
       "concello": "Lalín",
       "estado": "activa"
+    },
+    {
+      "codigo": "32008941",
+      "nome": "IES Eduardo Blanco Amor",
+      "concello": "Ourense",
+      "estado": "activa"
     }
   ]
 }
