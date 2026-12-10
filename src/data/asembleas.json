@@ -737,6 +737,12 @@
       "nome": "IES da Pobra do Caramiñal",
       "concello": "A Pobra do Caramiñal",
       "estado": "activa"
+    },
+    {
+      "codigo": "36020246",
+      "nome": "IES Illa de Ons",
+      "concello": "Bueu",
+      "estado": "activa"
     }
   ]
 }
