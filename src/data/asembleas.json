@@ -731,6 +731,12 @@
       "nome": "IES A Cachada",
       "concello": "Boiro",
       "estado": "activa"
+    },
+    {
+      "codigo": "15025530",
+      "nome": "IES da Pobra do Caramiñal",
+      "concello": "A Pobra do Caramiñal",
+      "estado": "activa"
     }
   ]
 }
