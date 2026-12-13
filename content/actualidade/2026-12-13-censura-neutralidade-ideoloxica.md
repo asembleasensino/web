@@ -11,7 +11,7 @@ convocatoria: false
 tamenEnActualidade: true
 territorio: Nacional
 draft: false
-galeriaDescarga: /uploads/2026-12-13-resposta-ás-declaracións-secretaria-xeral-do-ppdeg.pdf
+galeriaDescarga: /uploads/2026-12-13-resposta-neutralidade-ideoloxica.pdf
 ---
 O xoves pasado, a secretaria xeral do PPdeG, Paula Prado, pediu ás familias que velen pola neutralidade ideolóxica nas aulas e que, cando teñan coñecemento da súa vulneración, denuncien. Estas declaracións, que parecen querer enfrontar á comunidade educativa, parécennos dunha gravidade absoluta, e pensamos que non poden quedar sen resposta.
 
