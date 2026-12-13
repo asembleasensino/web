@@ -21,6 +21,6 @@ Educar en dereitos humanos si é ideoloxía. Hai unha ideoloxía detrás dos val
 
 O mundo é diverso, e presentar a realidade diversa do mundo non é adoutrinar, senón presentarlle ao noso alumnado unha paisaxe completa sobre a que construír a súa propia opinión e decidir como queren vivir en sociedade. Adoutrinar é, precisamente, ocultar esta realidade diversa. Adoutrinar é silenciar as voces disidentes. Adoutrinar é, sen dúbidas, silenciar ao profesorado.
 
-Comunicado en pdf: [](https://asembleasensino.gal/uploads/2026-12-13-resposta-%C3%A1s-declaraci%C3%B3ns-secretaria-xeral-do-ppdeg.pdf)[](https://asembleasensino.gal/uploads/2026-12-13-resposta-%C3%A1s-declaraci%C3%B3ns-secretaria-xeral-do-ppdeg.pdf)
+Comunicado en pdf: <https://asembleasensino.gal/uploads/2026-12-13-resposta-%C3%A1s-declaraci%C3%B3ns-secretaria-xeral-do-ppdeg.pdf>[](https://asembleasensino.gal/uploads/2026-12-13-resposta-%C3%A1s-declaraci%C3%B3ns-secretaria-xeral-do-ppdeg.pdf)[](https://asembleasensino.gal/uploads/2026-12-13-resposta-%C3%A1s-declaraci%C3%B3ns-secretaria-xeral-do-ppdeg.pdf)
 
 Materiais contra a neutralidade ideolóxica para empregar nas aulas: <https://drive.google.com/drive/folders/1EpUsIDjYcackZuUq51IGZoKYooENlbn7?usp=drive_link>
