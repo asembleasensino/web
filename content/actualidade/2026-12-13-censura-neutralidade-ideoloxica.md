@@ -11,7 +11,7 @@ convocatoria: false
 tamenEnActualidade: true
 territorio: Nacional
 draft: false
-galeriaDescarga: /uploads/2026-12-13-resposta-ás-declaracións-secretaria-xeral-do-ppdeg.pdf
+galeriaDescarga: /uploads/2026-12-13-resposta-neutralidade-ideoloxica.pdf
 ---
 O xoves pasado, a secretaria xeral do PPdeG, Paula Prado, pediu ás familias que velen pola neutralidade ideolóxica nas aulas e que, cando teñan coñecemento da súa vulneración, denuncien. Estas declaracións, que parecen querer enfrontar á comunidade educativa, parécennos dunha gravidade absoluta, e pensamos que non poden quedar sen resposta.
 
@@ -21,6 +21,6 @@ Educar en dereitos humanos si é ideoloxía. Hai unha ideoloxía detrás dos val
 
 O mundo é diverso, e presentar a realidade diversa do mundo non é adoutrinar, senón presentarlle ao noso alumnado unha paisaxe completa sobre a que construír a súa propia opinión e decidir como queren vivir en sociedade. Adoutrinar é, precisamente, ocultar esta realidade diversa. Adoutrinar é silenciar as voces disidentes. Adoutrinar é, sen dúbidas, silenciar ao profesorado.
 
-Comunicado en pdf: [](https://asembleasensino.gal/uploads/2026-12-13-resposta-%C3%A1s-declaraci%C3%B3ns-secretaria-xeral-do-ppdeg.pdf)
+Comunicado en pdf: <https://asembleasensino.gal/uploads/2026-12-13-resposta-%C3%A1s-declaraci%C3%B3ns-secretaria-xeral-do-ppdeg.pdf>[](https://asembleasensino.gal/uploads/2026-12-13-resposta-%C3%A1s-declaraci%C3%B3ns-secretaria-xeral-do-ppdeg.pdf)[](https://asembleasensino.gal/uploads/2026-12-13-resposta-%C3%A1s-declaraci%C3%B3ns-secretaria-xeral-do-ppdeg.pdf)
 
 Materiais contra a neutralidade ideolóxica para empregar nas aulas: <https://drive.google.com/drive/folders/1EpUsIDjYcackZuUq51IGZoKYooENlbn7?usp=drive_link>
