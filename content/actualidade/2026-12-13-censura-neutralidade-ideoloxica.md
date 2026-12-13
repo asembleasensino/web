@@ -5,7 +5,7 @@ type: Comunicado
 summary: Tras as declaracións do PPdeG animando ás familias a denunciar a
   “vulneración da neutralidade”, as Asembleas reivindicamos a nosa obriga de
   educar na igualdade e do dereito a defender o ensino público!
-image: /uploads/whatsapp-image-2026-12-13-at-20.01.17.jpeg
+image: /uploads/whatsapp-image-2026-12-13-at-20.50.06.jpeg
 featured: false
 convocatoria: false
 tamenEnActualidade: true
