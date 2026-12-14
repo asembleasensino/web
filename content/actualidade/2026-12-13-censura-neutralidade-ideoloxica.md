@@ -13,7 +13,7 @@ territorio: Nacional
 draft: false
 galeriaDescarga: /uploads/2026-12-13-resposta-neutralidade_ideoloxica.pdf
 ---
-O xoves pasado, a secretaria xeral do PPdeG, Paula Prado, pediu ás familias que velen pola neutralidade ideolóxica nas aulas e que, cando teñan coñecemento da súa vulneración, denuncien. Estas declaracións, que parecen querer enfrontar á comunidade educativa, parécennos dunha gravidade absoluta, e pensamos que non poden quedar sen resposta.
+O xoves pasado, a secretaria xeral do PPdeG, Paula Prado, [pediu ás familias que velen pola neutralidade ideolóxica nas aulas](https://www.elcorreogallego.es/galicia/2026/12/10/ppdeg-pide-familias-denuncien-falta-137359348.html) e que, cando teñan coñecemento da súa vulneración, denuncien. Estas declaracións, [reafirmadas por Alfonso Rueda](https://www.nosdiario.gal/politica/rueda-defende-control-ideoloxico-nas-aulas-reforza-chamado-paula-prado-denunciar/20261214160046275063.html) e que parecen querer enfrontar á comunidade educativa, parécennos dunha gravidade absoluta, e pensamos que non poden quedar sen resposta.
 
 A formación do alumnado non consiste só na adquisición de coñecementos ou no desenvolvemento de competencias lingüísticas, matemáticas ou dixitais. Unha parte fundamental do traballo do profesorado, e así o recolle a lei educativa, é formar ao noso alumnado como persoas que participan na sociedade. É a nosa obriga, a nosa prerrogativa e o noso orgullo formar ao alumnado en igualdade de xénero, diversidade afectivo-sexual, inclusión, dereitos humanos ou educación intercultural, todos estes, termos recollidos directamente da redacción da lei.
 
